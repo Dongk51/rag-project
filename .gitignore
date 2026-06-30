@@ -1,0 +1,20 @@
+# Virtual environment
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Vector DB (local data)
+chroma_db/
+
+# Documents (local source files)
+docs/
+
+# Environment variables
+.env
+
+# OS
+.DS_Store
+Thumbs.db
